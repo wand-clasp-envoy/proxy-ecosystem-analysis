@@ -12,6 +12,7 @@
 | [dalazhi](https://gist.github.com/dalazhi/00911343ab05017bdb181c377b3776f4) | `history.yaml` | 424 | - | - | - | - | 2025-04-17 | 2026-04-05 |
 | [fdzzxzxx](https://gist.github.com/fdzzxzxx/c6a98bad66f358daf6d9b0128c4aed74) | `history.yaml` | 408 | - | - | - | - | 2026-09-17 | 2026-11-19 |
 | [crk912](https://gist.github.com/crk912/7310fbfaa5387a95be90b5415065b92e) | `clash.yaml` | 358 | - | - | - | - | 2026-11-12 | 2026-11-23 |
+| [anaer](https://gist.github.com/anaer/f0ba4dda0c0e106c9497bad193d9d3d9) | `All.yaml` | 303 | - | - | - | - | 2025-04-22 | 2026-11-28 |
 | [lzj05](https://gist.github.com/lzj05/c7a3615e1fd9ccdd4a9a5caf853d6d54) | `all.yaml` | 285 | - | - | - | - | 2025-03-31 | 2026-11-23 |
 | [tohand3](https://gist.github.com/tohand3/948a710aaf95285040190902708d4b59) | `nodes-sfzy-clash.yaml` | 218 | - | - | - | - | 2026-11-05 | 2026-11-23 |
 | [scaleflower](https://gist.github.com/scaleflower/20a2175ba0525a3660c40b837caeb97b) | `all.yaml` | 209 | - | - | - | - | 2026-07-26 | 2026-11-22 |
@@ -20,6 +21,7 @@
 | [hbl426715](https://gist.github.com/hbl426715/6ddca8bc32a9c20b10ac0bd0cbe07d89) | `clash.yaml` | 108 | - | - | - | - | 2026-11-12 | 2026-11-23 |
 | [Methellli](https://gist.github.com/Methellli/28a02ed3c3085510415c07eb9fc238a2) | `all.yaml` | 106 | - | - | - | - | 2025-05-03 | 2026-11-22 |
 | [qingkong732077-pixel](https://gist.github.com/qingkong732077-pixel/a653cc99a435e096429758da1a76230b) | `clash.yaml` | 91 | - | - | - | - | 2026-11-21 | 2026-11-22 |
+| [hee1310](https://gist.github.com/hee1310/3d69c9c97934b3d90ae475ebb4353e40) | `all.yaml` | 73 | - | - | - | - | 2026-02-28 | 2026-11-28 |
 | [xuefei666](https://gist.github.com/xuefei666/93f75e9399ede1d9304aa955c78d79a4) | `all.yaml` | 72 | - | - | - | - | 2026-06-27 | 2026-07-25 |
 | [kenzhao11](https://gist.github.com/kenzhao11/615aa7e63da6089ec69abd2e73f9f941) | `clash.yaml` | 64 | - | - | - | - | 2026-11-12 | 2026-11-18 |
 | [December000](https://gist.github.com/December000/fd23d2530ffc29264297a5e687a79ecd) | `all.yaml` | 57 | - | - | - | - | 2025-10-05 | 2026-11-23 |
