@@ -30,6 +30,7 @@
 | [anmingyu777](https://gist.github.com/anmingyu777/c9260ab02858db6e207a31c32372e920) | `all.yaml` | 50 | - | - | - | - | 2025-04-06 | 2026-11-18 |
 | [Tanzhaoh](https://gist.github.com/Tanzhaoh/cbdcd44fd4188a25474ad55d63fa4650) | `clash.yaml` | 49 | - | - | - | - | 2026-11-11 | 2026-11-30 |
 | [zr12276196-design](https://gist.github.com/zr12276196-design/899625d9b7ba12bf6530be248ea72e81) | `free-clash.yaml` | 47 | - | - | - | - | 2026-11-12 | 2026-11-23 |
+| [lzh542](https://gist.github.com/lzh542/1575f16c97f60f84326a78230c796a50) | `clash.yaml` | 46 | - | - | - | - | 2026-11-30 | 2026-11-30 |
 | [iso8434](https://gist.github.com/iso8434/fb962ef570ba339ffa91cb7d644f0218) | `all.yaml` | 44 | - | - | - | - | 2025-05-11 | 2026-11-18 |
 | [tyoung-code](https://gist.github.com/tyoung-code/6013202cdeb1053f677f87e465de53c5) | `clash.yaml` | 39 | - | - | - | - | 2026-11-12 | 2026-11-23 |
 | [554mtntjch-code](https://gist.github.com/554mtntjch-code/3a1a5e147050f64d72d5b8f5c6d4d61c) | `clash.yaml` | 36 | - | - | - | - | 2026-11-12 | 2026-11-23 |
