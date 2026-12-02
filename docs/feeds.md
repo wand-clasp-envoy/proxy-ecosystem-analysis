@@ -47,6 +47,7 @@
 | [sucan2233](https://gist.github.com/sucan2233/7c426c2d0494ce074d41852e509be155) | `xxx-clash.yaml` | 22 | - | - | - | - | 2025-02-06 | 2026-11-23 |
 | [28caitianyi](https://gist.github.com/28caitianyi/a0b0dbfd6a18bac274a64fd468d63cc3) | `clash.yaml` | 22 | - | - | - | - | 2026-11-12 | 2026-11-20 |
 | [laohan9](https://gist.github.com/laohan9/ca8d1834927b4f19f4834fd9000abd9d) | `all.yaml` | 21 | - | - | - | - | 2026-04-24 | 2026-10-24 |
+| [King-411](https://gist.github.com/King-411/6b66b64ad70e50b6f6ca3e6007167684) | `clash.yaml` | 21 | - | - | - | - | 2026-12-02 | 2026-12-02 |
 | [zhangqiyang2-max](https://gist.github.com/zhangqiyang2-max/47f1336a2e41af2e0f7f4313cc8c4bdc) | `clash.yaml` | 18 | - | - | - | - | 2026-11-11 | 2026-11-23 |
 | [alexrider2020](https://gist.github.com/alexrider2020/1eb1925c4df51249fcf8b78a2ab899bb) | `clash.yaml` | 18 | - | - | - | - | 2026-06-15 | 2026-11-23 |
 | [Azhuai](https://gist.github.com/Azhuai/a511693fe905c450f3145ddf9e16d546) | `all.yaml` | 15 | - | - | - | - | 2025-05-26 | 2026-11-23 |
