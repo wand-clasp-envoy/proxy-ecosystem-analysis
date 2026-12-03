@@ -63,4 +63,5 @@
 | [WLget](https://gist.github.com/WLget/aeb222e378a8dcbd74e06413dbacf400) | `all.yaml` | 3 | - | - | - | - | 2025-05-19 | 2026-11-23 |
 | [wubiinsumaitong](https://gist.github.com/wubiinsumaitong/5328cc620bb8fcd6644f70b4485266ea) | `mihomo.yaml` | 3 | - | - | - | - | 2025-09-09 | 2026-07-20 |
 | [CN751](https://gist.github.com/CN751/7dc7c38b5c0c4791dbad7a498e2f04f1) | `phone-clash.yaml` | 3 | - | - | - | - | 2026-12-03 | 2026-12-03 |
+| [CN751](https://gist.github.com/CN751/f64a81b5dce3b6af3d45157ff1999e61) | `phone-clash.yaml` | 3 | - | - | - | - | 2026-12-03 | 2026-12-03 |
 | [liwoyuandiane](https://gist.github.com/liwoyuandiane/1790c326bb7a38977a552913b5aa9286) | `all.yaml` | 2 | - | - | - | - | 2025-03-29 | 2026-11-23 |
