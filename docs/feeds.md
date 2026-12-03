@@ -4,6 +4,7 @@
 
 | 发布者 | 节点文件 | 节点数 | 24h 存活 | 更新间隔 | 分组/规则 | base64 覆盖 | 创建 | 最近更新 |
 |---|---|---:|---:|---:|---:|---:|---|---|
+| [kyotoko61-ops](https://gist.github.com/kyotoko61-ops/e0e40d582f1b2fb8f34eceba49c9c7c5) | `all.yaml` | 4198 | - | - | - | - | 2026-03-16 | 2026-12-03 |
 | [HAIDEJIANG](https://gist.github.com/HAIDEJIANG/b68d405379a0ffd9b686c6c497b484c1) | `history.yaml` | 3482 | - | - | - | - | 2026-07-25 | 2026-11-23 |
 | [itq5](https://gist.github.com/itq5/18576046192f2531bb9d038671cb5874) | `clash.yaml` | 2539 | - | - | - | - | 2026-05-27 | 2026-11-23 |
 | [Hadithub](https://gist.github.com/Hadithub/7bcf6a51e745c22f15084738be1ff64a) | `history.yaml` | 2170 | - | - | - | - | 2026-01-13 | 2026-05-14 |
