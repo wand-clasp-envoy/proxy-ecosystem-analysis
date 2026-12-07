@@ -27,6 +27,7 @@
 | [kenzhao11](https://gist.github.com/kenzhao11/615aa7e63da6089ec69abd2e73f9f941) | `clash.yaml` | 64 | - | - | - | - | 2026-11-12 | 2026-11-18 |
 | [December000](https://gist.github.com/December000/fd23d2530ffc29264297a5e687a79ecd) | `all.yaml` | 57 | - | - | - | - | 2025-10-05 | 2026-11-23 |
 | [Tdison](https://gist.github.com/Tdison/6b745663fd038e3c63e0880ecc652bcf) | `all.yaml` | 54 | - | - | - | - | 2025-08-05 | 2026-11-23 |
+| [fuyujie57](https://gist.github.com/fuyujie57/d53ac81fc44c7ad8d45a8b5a57ef8f95) | `all.yaml` | 53 | - | - | - | - | 2026-12-07 | 2026-12-07 |
 | [Tdison](https://gist.github.com/Tdison/f44d3b82dfeda5754e16c2ffc30cf8c1) | `all.yaml` | 52 | - | - | - | - | 2026-06-02 | 2026-06-10 |
 | [anmingyu777](https://gist.github.com/anmingyu777/c9260ab02858db6e207a31c32372e920) | `all.yaml` | 50 | - | - | - | - | 2025-04-06 | 2026-11-18 |
 | [Tanzhaoh](https://gist.github.com/Tanzhaoh/cbdcd44fd4188a25474ad55d63fa4650) | `clash.yaml` | 49 | - | - | - | - | 2026-11-11 | 2026-11-30 |
