@@ -68,3 +68,4 @@
 | [CN751](https://gist.github.com/CN751/7dc7c38b5c0c4791dbad7a498e2f04f1) | `phone-clash.yaml` | 3 | - | - | - | - | 2026-12-03 | 2026-12-03 |
 | [CN751](https://gist.github.com/CN751/f64a81b5dce3b6af3d45157ff1999e61) | `phone-clash.yaml` | 3 | - | - | - | - | 2026-12-03 | 2026-12-03 |
 | [liwoyuandiane](https://gist.github.com/liwoyuandiane/1790c326bb7a38977a552913b5aa9286) | `all.yaml` | 2 | - | - | - | - | 2025-03-29 | 2026-11-23 |
+| [jack128-a](https://gist.github.com/jack128-a/dd72723e310a9457f7fff0bc2c89c174) | `ur-us-clash.yaml` | 1 | - | - | - | - | 2026-12-08 | 2026-12-08 |
