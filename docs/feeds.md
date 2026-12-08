@@ -53,6 +53,7 @@
 | [zhangqiyang2-max](https://gist.github.com/zhangqiyang2-max/47f1336a2e41af2e0f7f4313cc8c4bdc) | `clash.yaml` | 18 | - | - | - | - | 2026-11-11 | 2026-11-23 |
 | [alexrider2020](https://gist.github.com/alexrider2020/1eb1925c4df51249fcf8b78a2ab899bb) | `clash.yaml` | 18 | - | - | - | - | 2026-06-15 | 2026-11-23 |
 | [Azhuai](https://gist.github.com/Azhuai/a511693fe905c450f3145ddf9e16d546) | `all.yaml` | 15 | - | - | - | - | 2025-05-26 | 2026-11-23 |
+| [mcxiaoke](https://gist.github.com/mcxiaoke/d41b9f6aefe15002b38b95c96c60ffc0) | `clash.yaml` | 15 | - | - | - | - | 2024-06-01 | 2026-12-08 |
 | [antioxi1](https://gist.github.com/antioxi1/0806402949a5e561a64a09183b1c5bac) | `clash.yaml` | 11 | - | - | - | - | 2026-11-11 | 2026-11-23 |
 | [RunZH](https://gist.github.com/RunZH/96004e95cb32641ec2945f8482b85ea0) | `clash.yaml` | 10 | - | - | - | - | 2026-11-20 | 2026-11-23 |
 | [xiaopicheng0414](https://gist.github.com/xiaopicheng0414/ea992a8fa13233c711fb5f72b2668141) | `clash.yaml` | 10 | - | - | - | - | 2026-11-12 | 2026-11-23 |
