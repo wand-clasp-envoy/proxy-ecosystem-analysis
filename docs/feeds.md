@@ -37,6 +37,7 @@
 | [tyoung-code](https://gist.github.com/tyoung-code/6013202cdeb1053f677f87e465de53c5) | `clash.yaml` | 39 | - | - | - | - | 2026-11-12 | 2026-11-23 |
 | [554mtntjch-code](https://gist.github.com/554mtntjch-code/3a1a5e147050f64d72d5b8f5c6d4d61c) | `clash.yaml` | 36 | - | - | - | - | 2026-11-12 | 2026-11-23 |
 | [xuefei666](https://gist.github.com/xuefei666/ba24b4e7ecda0a57bfbd65604c63774e) | `all.yaml` | 36 | - | - | - | - | 2025-11-01 | 2026-08-10 |
+| [lighttime176](https://gist.github.com/lighttime176/03fbf206dba2e3f57370115d7dd15fcd) | `clash.yaml` | 36 | - | - | - | - | 2024-11-25 | 2026-12-12 |
 | [st0rer](https://gist.github.com/st0rer/52759ee3f68c3d4b2f2d53c307867471) | `clash.yaml` | 35 | - | - | - | - | 2026-11-15 | 2026-11-23 |
 | [zzworker](https://gist.github.com/zzworker/d7b40db5b514a2ad4581bd38086eee15) | `clash.yaml` | 35 | - | - | - | - | 2026-11-12 | 2026-11-23 |
 | [skysph-dev](https://gist.github.com/skysph-dev/5b55986287442543485b30468db3eb65) | `clash.yaml` | 35 | - | - | - | - | 2026-11-12 | 2026-11-22 |
