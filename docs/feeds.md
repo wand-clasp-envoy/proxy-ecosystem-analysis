@@ -9,6 +9,7 @@
 | [itq5](https://gist.github.com/itq5/18576046192f2531bb9d038671cb5874) | `clash.yaml` | 2539 | - | - | - | - | 2026-05-27 | 2026-11-23 |
 | [Hadithub](https://gist.github.com/Hadithub/7bcf6a51e745c22f15084738be1ff64a) | `history.yaml` | 2170 | - | - | - | - | 2026-01-13 | 2026-05-14 |
 | [yockliu](https://gist.github.com/yockliu/d148a848435f429748490bd193ef08ad) | `nodes_clash.yaml` | 1524 | - | - | - | - | 2026-03-11 | 2026-11-23 |
+| [2025chunxi](https://gist.github.com/2025chunxi/f0f05d2e378055c642916aec4252fad4) | `clash.yaml` | 1180 | - | - | - | - | 2026-12-17 | 2026-12-17 |
 | [rockdale1899-alt](https://gist.github.com/rockdale1899-alt/822c95e7a9648a0283e7841270c75f3b) | `all.yaml` | 931 | - | - | - | - | 2026-08-01 | 2026-11-23 |
 | [dalazhi](https://gist.github.com/dalazhi/00911343ab05017bdb181c377b3776f4) | `history.yaml` | 424 | - | - | - | - | 2025-04-17 | 2026-04-05 |
 | [fdzzxzxx](https://gist.github.com/fdzzxzxx/c6a98bad66f358daf6d9b0128c4aed74) | `history.yaml` | 408 | - | - | - | - | 2026-09-17 | 2026-11-19 |
