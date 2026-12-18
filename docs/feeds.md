@@ -26,6 +26,7 @@
 | [hee1310](https://gist.github.com/hee1310/3d69c9c97934b3d90ae475ebb4353e40) | `all.yaml` | 73 | - | - | - | - | 2026-02-28 | 2026-11-28 |
 | [xuefei666](https://gist.github.com/xuefei666/93f75e9399ede1d9304aa955c78d79a4) | `all.yaml` | 72 | - | - | - | - | 2026-06-27 | 2026-07-25 |
 | [kenzhao11](https://gist.github.com/kenzhao11/615aa7e63da6089ec69abd2e73f9f941) | `clash.yaml` | 64 | - | - | - | - | 2026-11-12 | 2026-11-18 |
+| [XIANGYUNTIAN](https://gist.github.com/XIANGYUNTIAN/6f2ff6a7735e5581590e18d76b25acae) | `clash.yaml` | 62 | - | - | - | - | 2026-12-18 | 2026-12-18 |
 | [December000](https://gist.github.com/December000/fd23d2530ffc29264297a5e687a79ecd) | `all.yaml` | 57 | - | - | - | - | 2025-10-05 | 2026-11-23 |
 | [Tdison](https://gist.github.com/Tdison/6b745663fd038e3c63e0880ecc652bcf) | `all.yaml` | 54 | - | - | - | - | 2025-08-05 | 2026-11-23 |
 | [fuyujie57](https://gist.github.com/fuyujie57/d53ac81fc44c7ad8d45a8b5a57ef8f95) | `all.yaml` | 53 | - | - | - | - | 2026-12-07 | 2026-12-07 |
