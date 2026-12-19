@@ -6,6 +6,7 @@
 |---|---|---:|---:|---:|---:|---:|---|---|
 | [kyotoko61-ops](https://gist.github.com/kyotoko61-ops/e0e40d582f1b2fb8f34eceba49c9c7c5) | `all.yaml` | 4198 | - | - | - | - | 2026-03-16 | 2026-12-03 |
 | [HAIDEJIANG](https://gist.github.com/HAIDEJIANG/b68d405379a0ffd9b686c6c497b484c1) | `history.yaml` | 3482 | - | - | - | - | 2026-07-25 | 2026-11-23 |
+| [shuaidaoya](https://gist.github.com/shuaidaoya/9e5cf2749c0ce79932dd9229d9b4162b) | `history.yaml` | 3048 | - | - | - | - | 2025-09-16 | 2026-03-11 |
 | [itq5](https://gist.github.com/itq5/18576046192f2531bb9d038671cb5874) | `clash.yaml` | 2539 | - | - | - | - | 2026-05-27 | 2026-11-23 |
 | [Hadithub](https://gist.github.com/Hadithub/7bcf6a51e745c22f15084738be1ff64a) | `history.yaml` | 2170 | - | - | - | - | 2026-01-13 | 2026-05-14 |
 | [yockliu](https://gist.github.com/yockliu/d148a848435f429748490bd193ef08ad) | `nodes_clash.yaml` | 1524 | - | - | - | - | 2026-03-11 | 2026-11-23 |
@@ -37,6 +38,7 @@
 | [zr12276196-design](https://gist.github.com/zr12276196-design/899625d9b7ba12bf6530be248ea72e81) | `free-clash.yaml` | 47 | - | - | - | - | 2026-11-12 | 2026-11-23 |
 | [lzh542](https://gist.github.com/lzh542/1575f16c97f60f84326a78230c796a50) | `clash.yaml` | 46 | - | - | - | - | 2026-11-30 | 2026-11-30 |
 | [iso8434](https://gist.github.com/iso8434/fb962ef570ba339ffa91cb7d644f0218) | `all.yaml` | 44 | - | - | - | - | 2025-05-11 | 2026-11-18 |
+| [obullxl](https://gist.github.com/obullxl/4bcfeb5993b332f6f99dd6c912497833) | `all.yaml` | 40 | - | - | - | - | 2026-03-05 | 2026-03-15 |
 | [tyoung-code](https://gist.github.com/tyoung-code/6013202cdeb1053f677f87e465de53c5) | `clash.yaml` | 39 | - | - | - | - | 2026-11-12 | 2026-11-23 |
 | [554mtntjch-code](https://gist.github.com/554mtntjch-code/3a1a5e147050f64d72d5b8f5c6d4d61c) | `clash.yaml` | 36 | - | - | - | - | 2026-11-12 | 2026-11-23 |
 | [xuefei666](https://gist.github.com/xuefei666/ba24b4e7ecda0a57bfbd65604c63774e) | `all.yaml` | 36 | - | - | - | - | 2025-11-01 | 2026-08-10 |
