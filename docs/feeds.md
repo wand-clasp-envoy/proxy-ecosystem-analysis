@@ -25,6 +25,7 @@
 | [qingkong732077-pixel](https://gist.github.com/qingkong732077-pixel/a653cc99a435e096429758da1a76230b) | `clash.yaml` | 91 | - | - | - | - | 2026-11-21 | 2026-11-22 |
 | [hee1310](https://gist.github.com/hee1310/3d69c9c97934b3d90ae475ebb4353e40) | `all.yaml` | 73 | - | - | - | - | 2026-02-28 | 2026-11-28 |
 | [xuefei666](https://gist.github.com/xuefei666/93f75e9399ede1d9304aa955c78d79a4) | `all.yaml` | 72 | - | - | - | - | 2026-06-27 | 2026-07-25 |
+| [Xinzhikab](https://gist.github.com/Xinzhikab/bb39fd657cdbfbe4787c8d066159a341) | `clash.yaml` | 69 | - | - | - | - | 2026-12-19 | 2026-12-19 |
 | [kenzhao11](https://gist.github.com/kenzhao11/615aa7e63da6089ec69abd2e73f9f941) | `clash.yaml` | 64 | - | - | - | - | 2026-11-12 | 2026-11-18 |
 | [XIANGYUNTIAN](https://gist.github.com/XIANGYUNTIAN/6f2ff6a7735e5581590e18d76b25acae) | `clash.yaml` | 62 | - | - | - | - | 2026-12-18 | 2026-12-18 |
 | [December000](https://gist.github.com/December000/fd23d2530ffc29264297a5e687a79ecd) | `all.yaml` | 57 | - | - | - | - | 2025-10-05 | 2026-11-23 |
