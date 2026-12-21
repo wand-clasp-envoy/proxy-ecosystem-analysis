@@ -62,6 +62,7 @@
 | [Azhuai](https://gist.github.com/Azhuai/a511693fe905c450f3145ddf9e16d546) | `all.yaml` | 15 | - | - | - | - | 2025-05-26 | 2026-11-23 |
 | [mcxiaoke](https://gist.github.com/mcxiaoke/d41b9f6aefe15002b38b95c96c60ffc0) | `clash.yaml` | 15 | - | - | - | - | 2024-06-01 | 2026-12-08 |
 | [antioxi1](https://gist.github.com/antioxi1/0806402949a5e561a64a09183b1c5bac) | `clash.yaml` | 11 | - | - | - | - | 2026-11-11 | 2026-11-23 |
+| [Chabons](https://gist.github.com/Chabons/c1992be4120fdaf07d6e0d2f6252e603) | `clash.yaml` | 11 | - | - | - | - | 2026-03-23 | 2026-12-21 |
 | [RunZH](https://gist.github.com/RunZH/96004e95cb32641ec2945f8482b85ea0) | `clash.yaml` | 10 | - | - | - | - | 2026-11-20 | 2026-11-23 |
 | [xiaopicheng0414](https://gist.github.com/xiaopicheng0414/ea992a8fa13233c711fb5f72b2668141) | `clash.yaml` | 10 | - | - | - | - | 2026-11-12 | 2026-11-23 |
 | [suhuicao1-arch](https://gist.github.com/suhuicao1-arch/59b9b59469fecffcf8977a11f1c63548) | `clash.yaml` | 10 | - | - | - | - | 2026-11-12 | 2026-11-23 |
