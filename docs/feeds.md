@@ -12,6 +12,7 @@
 | [yockliu](https://gist.github.com/yockliu/d148a848435f429748490bd193ef08ad) | `nodes_clash.yaml` | 1524 | - | - | - | - | 2026-03-11 | 2026-11-23 |
 | [2025chunxi](https://gist.github.com/2025chunxi/f0f05d2e378055c642916aec4252fad4) | `clash.yaml` | 1180 | - | - | - | - | 2026-12-17 | 2026-12-17 |
 | [rockdale1899-alt](https://gist.github.com/rockdale1899-alt/822c95e7a9648a0283e7841270c75f3b) | `all.yaml` | 931 | - | - | - | - | 2026-08-01 | 2026-11-23 |
+| [bindadada](https://gist.github.com/bindadada/0ff1d1c3c1a4e5617dceb44f665b6b6e) | `free-clash.yaml` | 643 | - | - | - | - | 2026-12-21 | 2026-12-21 |
 | [dalazhi](https://gist.github.com/dalazhi/00911343ab05017bdb181c377b3776f4) | `history.yaml` | 424 | - | - | - | - | 2025-04-17 | 2026-04-05 |
 | [fdzzxzxx](https://gist.github.com/fdzzxzxx/c6a98bad66f358daf6d9b0128c4aed74) | `history.yaml` | 408 | - | - | - | - | 2026-09-17 | 2026-11-19 |
 | [crk912](https://gist.github.com/crk912/7310fbfaa5387a95be90b5415065b92e) | `clash.yaml` | 358 | - | - | - | - | 2026-11-12 | 2026-11-23 |
@@ -78,4 +79,5 @@
 | [CN751](https://gist.github.com/CN751/7dc7c38b5c0c4791dbad7a498e2f04f1) | `phone-clash.yaml` | 3 | - | - | - | - | 2026-12-03 | 2026-12-03 |
 | [CN751](https://gist.github.com/CN751/f64a81b5dce3b6af3d45157ff1999e61) | `phone-clash.yaml` | 3 | - | - | - | - | 2026-12-03 | 2026-12-03 |
 | [liwoyuandiane](https://gist.github.com/liwoyuandiane/1790c326bb7a38977a552913b5aa9286) | `all.yaml` | 2 | - | - | - | - | 2025-03-29 | 2026-11-23 |
+| [fengkuangdeshitou](https://gist.github.com/fengkuangdeshitou/eee357f51c4b561e69621aad6fe3b146) | `clash.yaml` | 2 | - | - | - | - | 2026-12-21 | 2026-12-21 |
 | [jack128-a](https://gist.github.com/jack128-a/dd72723e310a9457f7fff0bc2c89c174) | `ur-us-clash.yaml` | 1 | - | - | - | - | 2026-12-08 | 2026-12-08 |
