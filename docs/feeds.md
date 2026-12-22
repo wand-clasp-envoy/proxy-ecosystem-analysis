@@ -25,6 +25,7 @@
 | [hbl426715](https://gist.github.com/hbl426715/6ddca8bc32a9c20b10ac0bd0cbe07d89) | `clash.yaml` | 108 | - | - | - | - | 2026-11-12 | 2026-11-23 |
 | [Methellli](https://gist.github.com/Methellli/28a02ed3c3085510415c07eb9fc238a2) | `all.yaml` | 106 | - | - | - | - | 2025-05-03 | 2026-11-22 |
 | [qingkong732077-pixel](https://gist.github.com/qingkong732077-pixel/a653cc99a435e096429758da1a76230b) | `clash.yaml` | 91 | - | - | - | - | 2026-11-21 | 2026-11-22 |
+| [lkeilejy](https://gist.github.com/lkeilejy/82a154926418eba5af6ecf92c7458dab) | `all.yaml` | 89 | - | - | - | - | 2026-12-22 | 2026-12-22 |
 | [hee1310](https://gist.github.com/hee1310/3d69c9c97934b3d90ae475ebb4353e40) | `all.yaml` | 73 | - | - | - | - | 2026-02-28 | 2026-11-28 |
 | [xuefei666](https://gist.github.com/xuefei666/93f75e9399ede1d9304aa955c78d79a4) | `all.yaml` | 72 | - | - | - | - | 2026-06-27 | 2026-07-25 |
 | [Xinzhikab](https://gist.github.com/Xinzhikab/bb39fd657cdbfbe4787c8d066159a341) | `clash.yaml` | 69 | - | - | - | - | 2026-12-19 | 2026-12-19 |
@@ -69,6 +70,7 @@
 | [suhuicao1-arch](https://gist.github.com/suhuicao1-arch/59b9b59469fecffcf8977a11f1c63548) | `clash.yaml` | 10 | - | - | - | - | 2026-11-12 | 2026-11-23 |
 | [Binaryinject](https://gist.github.com/Binaryinject/efb3de73b52c5b4ffdf74a85835dd6d6) | `clash.yaml` | 10 | - | - | - | - | 2026-01-19 | 2026-12-09 |
 | [SimonZhou1028](https://gist.github.com/SimonZhou1028/be5ae871e29b0b1a6a0dc02f7a1f2bcd) | `clash.yaml` | 10 | - | - | - | - | 2026-12-20 | 2026-12-20 |
+| [zhao1012](https://gist.github.com/zhao1012/4fed5d9375b7fa072a6106737cdc927c) | `clash.yaml` | 10 | - | - | - | - | 2026-12-21 | 2026-12-22 |
 | [zhuoyangqw](https://gist.github.com/zhuoyangqw/832e78300f348f3588ef28f194c9131c) | `clash.yaml` | 7 | - | - | - | - | 2026-11-12 | 2026-11-23 |
 | [swchiguge1-create](https://gist.github.com/swchiguge1-create/72b0267ece4cc1305e257bd925505c69) | `clash.yaml` | 5 | - | - | - | - | 2026-11-12 | 2026-11-22 |
 | [ansir999](https://gist.github.com/ansir999/f785ca3a330b9e324664608c42b92048) | `all.yaml` | 5 | - | - | - | - | 2026-02-15 | 2026-04-29 |
