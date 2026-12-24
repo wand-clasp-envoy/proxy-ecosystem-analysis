@@ -53,6 +53,7 @@
 | [qayunxiao](https://gist.github.com/qayunxiao/3a74046dabad6df35b7dda74701033f6) | `clash.yaml` | 30 | - | - | - | - | 2026-11-12 | 2026-12-17 |
 | [1009476063](https://gist.github.com/1009476063/98ee639023acbec7a4b086cc87cd2de7) | `vpn_subs_jianguo_clash.yaml` | 27 | - | - | - | - | 2026-06-22 | 2026-11-23 |
 | [sn1029](https://gist.github.com/sn1029/3776c3e8f57dc010d9562504e760b2ae) | `clash.yaml` | 25 | - | - | - | - | 2026-11-12 | 2026-11-27 |
+| [brownre173](https://gist.github.com/brownre173/9d3d8db547d3fe92054b9c571ef9e7a0) | `clash.yaml` | 25 | - | - | - | - | 2026-12-24 | 2026-12-24 |
 | [Mathdeep258](https://gist.github.com/Mathdeep258/007cc1adcae763f9388259f71fea0b40) | `all.yaml` | 24 | - | - | - | - | 2026-07-07 | 2026-11-23 |
 | [crazyjtt11](https://gist.github.com/crazyjtt11/f7b5dc1b2ae0aed985c65123f54937a6) | `clash.yaml` | 23 | - | - | - | - | 2026-06-19 | 2026-12-01 |
 | [sucan2233](https://gist.github.com/sucan2233/7c426c2d0494ce074d41852e509be155) | `xxx-clash.yaml` | 22 | - | - | - | - | 2025-02-06 | 2026-11-23 |
