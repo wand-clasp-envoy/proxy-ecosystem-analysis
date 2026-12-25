@@ -24,6 +24,7 @@
 | [xuehu2319](https://gist.github.com/xuehu2319/56d8962c13b41942989100c0b404994d) | `all.yaml` | 184 | - | - | - | - | 2025-04-22 | 2026-10-08 |
 | [hbl426715](https://gist.github.com/hbl426715/6ddca8bc32a9c20b10ac0bd0cbe07d89) | `clash.yaml` | 108 | - | - | - | - | 2026-11-12 | 2026-11-23 |
 | [Methellli](https://gist.github.com/Methellli/28a02ed3c3085510415c07eb9fc238a2) | `all.yaml` | 106 | - | - | - | - | 2025-05-03 | 2026-11-22 |
+| [trevorch](https://gist.github.com/trevorch/72d94cc9a97a0052069ef64ea54c8952) | `all.yaml` | 95 | - | - | - | - | 2026-12-25 | 2026-12-25 |
 | [qingkong732077-pixel](https://gist.github.com/qingkong732077-pixel/a653cc99a435e096429758da1a76230b) | `clash.yaml` | 91 | - | - | - | - | 2026-11-21 | 2026-11-22 |
 | [lkeilejy](https://gist.github.com/lkeilejy/82a154926418eba5af6ecf92c7458dab) | `all.yaml` | 89 | - | - | - | - | 2026-12-22 | 2026-12-22 |
 | [hee1310](https://gist.github.com/hee1310/3d69c9c97934b3d90ae475ebb4353e40) | `all.yaml` | 73 | - | - | - | - | 2026-02-28 | 2026-11-28 |
